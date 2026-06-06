@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://compareemailtools.com/sitemap.xml
